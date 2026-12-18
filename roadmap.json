@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "product": "OtusCore COS",
+  "roadmap_version": "1.0",
+  "programme_status": "proposed",
+  "programme_status_label": "Proposed master programme baseline",
+  "implementation_authorisation": "not_granted",
+  "updated_at": "2026-12-18",
+  "source": {
+    "title": "OtusCore COS — Master Architecture and Production Roadmap",
+    "version": "1.0",
+    "date": "2026-11",
+    "note": "This public roadmap is a high-level projection of the proposed programme baseline. It is not an implementation specification or authorisation."
+  },
+  "public_note": "Statuses describe the current programme position, not percentage completion or delivery promises. Existing foundations and completed workstreams do not by themselves mean that a stage has passed its acceptance gate. No delivery dates are committed.",
+  "stages": [
+    {
+      "id": 1,
+      "title": "Product architecture and foundations",
+      "status": "proposed_baseline",
+      "status_label": "Proposed baseline",
+      "summary": "Establish a coherent product and programme baseline, including clear responsibilities across Core, Site, Studio, Inspector and supporting services.",
+      "next_focus": "Consolidate the architecture, capability inventory, responsibility boundaries and stage acceptance criteria.",
+      "gate": "Product and component responsibilities are agreed, with no unresolved ownership conflicts."
+    },
+    {
+      "id": 2,
+      "title": "Core governance and security",
+      "status": "in_progress",
+      "status_label": "In progress",
+      "summary": "Strengthen module identity, lifecycle, execution governance and capability-based permissions within Core.",
+      "next_focus": "Complete the permissions and capability design, verify enforcement across integration boundaries and close the overall stage gate. A module lifecycle and execution-governance workstream has been completed; this does not close the stage.",
+      "gate": "Components execute only when identity, lifecycle, dependencies and authority are valid and enforced."
+    },
+    {
+      "id": 3,
+      "title": "Unified Storage Platform",
+      "status": "planned",
+      "status_label": "Planned",
+      "summary": "Define shared storage contracts and governance while preserving appropriate provider independence and existing verified storage mechanisms.",
+      "next_focus": "Establish storage identity, ownership, declarations, registry and provider boundaries.",
+      "gate": "Core can identify and govern storage, its ownership and scope, enforce access and report state."
+    },
+    {
+      "id": 4,
+      "title": "Compiler, runtime and evidence",
+      "status": "foundations_exist",
+      "status_label": "Existing foundations; consolidation ahead",
+      "summary": "Consolidate the declarative compiler pipeline, runtime controls, artifact integrity, execution evidence and inspection capabilities.",
+      "next_focus": "Verify end-to-end relationships between controlled execution, artifacts, lineage and evidence; distinguish observational replay from re-execution.",
+      "gate": "Execution is controlled, validated, recorded and inspectable, with verifiable artifact and evidence relationships."
+    },
+    {
+      "id": 5,
+      "title": "Backup and Disaster Recovery",
+      "status": "planned",
+      "status_label": "Planned",
+      "summary": "Establish independently verifiable backup and recovery capability for a complete COS installation.",
+      "next_focus": "Define recovery scope, independent backup destinations, verification, retention and coordinated restoration requirements.",
+      "gate": "A representative installation can be independently backed up, verified and restored with usable evidence."
+    },
+    {
+      "id": 6,
+      "title": "Site application",
+      "status": "in_progress",
+      "status_label": "In progress",
+      "summary": "Develop Site as the first complete COS application, using shared Core facilities while retaining its own content and publishing semantics.",
+      "next_focus": "Complete the end-to-end application workflow and verify operational, security and recovery requirements.",
+      "gate": "Site operates as a coherent application on Core and passes its defined product and operational acceptance criteria."
+    },
+    {
+      "id": 7,
+      "title": "Studio and management experience",
+      "status": "planned",
+      "status_label": "Planned",
+      "summary": "Create the authorised human management environment for configuration, Site editing, inspection and operational oversight.",
+      "next_focus": "Define the management experience and its boundaries against Core, Site, storage and security authorities.",
+      "gate": "Authorised users can manage and inspect the environment without relying on direct repository manipulation."
+    },
+    {
+      "id": 8,
+      "title": "Production packaging and release",
+      "status": "planned",
+      "status_label": "Planned",
+      "summary": "Establish a repeatable, documented and tested process for installation, deployment, upgrades, operation and support.",
+      "next_focus": "Define packaging, deployment, quality, security, recovery and release acceptance requirements.",
+      "gate": "COS can be installed, configured, secured, operated, upgraded, inspected and recovered through a documented release process."
+    }
+  ]
+}
