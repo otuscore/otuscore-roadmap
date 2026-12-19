@@ -5,7 +5,7 @@
   "programme_status": "proposed",
   "programme_status_label": "Proposed master programme baseline",
   "implementation_authorisation": "not_granted",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "source": {
     "title": "OtusCore COS — Master Architecture and Production Roadmap",
     "version": "1.0",
@@ -47,7 +47,7 @@
       "status": "foundations_exist",
       "status_label": "Existing foundations; consolidation ahead",
       "summary": "Consolidate the declarative compiler pipeline, runtime controls, artifact integrity, execution evidence and inspection capabilities.",
-      "next_focus": "Verify end-to-end relationships between controlled execution, artifacts, lineage and evidence; distinguish observational replay from re-execution.",
+      "next_focus": "Artifact integrity, HTML/JSON structural consistency and independent JSON consumption have been verified. Continue verifying end-to-end relationships between controlled execution, artifacts, lineage and evidence; distinguish observational replay from re-execution.",
       "gate": "Execution is controlled, validated, recorded and inspectable, with verifiable artifact and evidence relationships."
     },
     {
